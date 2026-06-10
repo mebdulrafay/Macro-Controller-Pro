@@ -1,4 +1,3 @@
-````markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9F43,100:FF6B6B&height=200&section=header&text=Macro%20Controller%20Pro&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Arduino%20%7C%20Python%20%7C%20Automation%20%7C%20Gesture%20Control&descAlignY=58&descSize=16" width="100%"/>
