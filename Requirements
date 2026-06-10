@@ -1,0 +1,7 @@
+# Macro Controller Dependencies
+# Install with: pip install -r requirements.txt
+
+customtkinter==5.2.1    # Modern GUI framework
+pyserial==3.5           # Arduino serial communication
+pillow==10.1.0          # Image/icon processing
+packaging
